@@ -1,10 +1,8 @@
 {
   "stats": {
-    "water_delivered_liters": 73000,
+    "water_delivered_liters": 101000,
     "goal_liters": 1000000,
-    "campaigns_completed": 0,
-    "families_reached": 640,
-    "donors": 312
+    "campaigns_completed": 0
   },
   "recent_campaigns": [
     {
